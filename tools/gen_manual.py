@@ -27,7 +27,7 @@ rows = [
  ('Bypass', R('bBypass'), 'Hear the dry signal to compare with the processed sound (shortcut B). The gain reduction meter keeps moving, like the hardware. Switching is crossfaded, no clicks.', 'on / off', 'off'),
  ('Guide', R('bGuide'), 'Short guide and keyboard shortcuts.', '', ''),
  ('Settings', R('bSettings'), 'Info bubbles, power saving, colour look (A neon navy, B purple soda pop, C charcoal) and the detector tap.', '', 'Look C, bubbles on, tap after Input'),
- ('About & Support', R('bAbout'), 'Version, licence, where your presets live, optional Ko-fi link.', '', ''),
+ ('About & Support', R('bAbout'), 'Version, licence, where your presets live, optional Ko-fi link, plus the Open Studio 87 Gear Updater and Open on GitHub buttons.', '', ''),
  ('Gain reduction ladder', (lx0, ladder[0]['y'] + oy - 6, lx1 - lx0, 24), 'Sixteen LEDs, 1 to 26 dB of gain reduction. Green up to 6 dB, yellow 7 to 10, orange 12 to 14, pink from 17.', '0 to 26 dB', ''),
  ('Ratio', (L['top'][0]['x'] + ox + 8, 118 + oy - 16, 560, 80), 'Eight ratios: ' + '; '.join(tips['Ratio ' + n] for n in ['1:1', '2:1', '3:1', '4:1', '6:1', '10:1', '20:1', 'Nuke']) + ' Click an LED or its label, or use the button: ' + pb[0], '1:1 to Nuke', '6:1'),
  ('THD level', (655 + ox - 52 + 52, 16 + oy - 4, 110, 100), 'Two indicators (not buttons). 1% THD lights when the added distortion reaches about 1%. Redline lights at about 3% THD and also when the output clips. Both look at the input stage and the distortion stages.', '', ''),
@@ -139,6 +139,13 @@ code,kbd{font-family:"JetBrains Mono",Consolas,monospace;font-size:13px;backgrou
 <p><b>Our own choices (the manuals give no numbers):</b> the knee width of each ratio, the shape of the Opto release curve, how much each distortion adds, the size of the +9 dB band boost, the amount of non-linearity in the input and output amps, the faster attack at 2:1 to 4:1, the loudness averaging of Level Match and the 0.1 dB step of Auto Trim. These are set by ear and may change in later versions; your saved projects keep loading.</p>
 <p><b>Not modelled:</b> the exact Link behaviour of the hardware in mono, and the way the hardware shifts the threshold with each ratio.</p>
 
+<h2>About and updates</h2>
+<p>The About &amp; Support window has two buttons for updates and the source code.</p>
+<ul>
+<li><b>Open Studio 87 Gear Updater:</b> opens Studio 87 Gear Updater to check this plugin for updates. Nothing is sent anywhere. If it is not installed, the GitHub page opens instead and a one-line note tells you so.</li>
+<li><b>Open on GitHub:</b> opens this plugin's home page on GitHub in your browser. Nothing is sent by the plugin.</li>
+</ul>
+<p>Get Studio 87 Gear Updater from <a href="https://github.com/SpeakingColors/gearupdater/releases">github.com/SpeakingColors/gearupdater/releases</a>.</p>
 <h2>Licence and thanks</h2>
 <p>AGPL-3.0-or-later. Built with JUCE (AGPLv3). Fonts: Barlow Condensed and JetBrains Mono, SIL Open Font Licence 1.1 (texts in the source folder <code>assets/fonts</code>). Source: <a href="https://github.com/SpeakingColors/Purrrstressor">github.com/SpeakingColors/Purrrstressor</a>. Optional support: <a href="https://ko-fi.com/studio87">ko-fi.com/studio87</a>.</p>
 </main></body></html>
