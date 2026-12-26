@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 # The release workflow passes the tag as PURR_VERSION so menu, installer and release agree.
-set(PURR_VERSION "0.1.0" CACHE STRING "Plugin version")
+set(PURR_VERSION "0.1.1" CACHE STRING "Plugin version")
 project(Purrrstressor VERSION ${PURR_VERSION})
 
 set(CMAKE_CXX_STANDARD 17)
@@ -26,11 +26,15 @@ juce_add_binary_data(PurrrAssets SOURCES
     assets/fonts/JetBrainsMono-Regular.ttf)
 set_target_properties(PurrrAssets PROPERTIES POSITION_INDEPENDENT_CODE ON)
 
+set(S87_FORMATS VST3)
+if(UNIX AND NOT APPLE)
+    list(APPEND S87_FORMATS Standalone)      # the app the Linux installer adds to the menu
+endif()
 juce_add_plugin(Purrrstressor
     COMPANY_NAME "Studio 87"
     PLUGIN_MANUFACTURER_CODE Stu8
     PLUGIN_CODE Prrr
-    FORMATS VST3
+    FORMATS ${S87_FORMATS}
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
     NEEDS_MIDI_OUTPUT FALSE
