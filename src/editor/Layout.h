@@ -6,7 +6,7 @@ struct Led { float cx, cy; int color; };          // color: 0 green, 1 yellow, 2
 struct Hit { Rc r; const char* tip; const char* name; };
 struct Txt { const char* s; Rc r; float size; bool ui; bool bold; float spacing; bool upper; bool title; };
 struct Btn { Rc r; const char* tip; };
-constexpr int W = 1200, H = 544;
+constexpr int W = 1200, H = 518;      // the footer strip of the first mockups (26 px) is left out
 constexpr Rc cheekL = { 0.0f, 0.0f, 52.0f, 544.0f };
 constexpr Rc cheekR = { 1148.0f, 0.0f, 52.0f, 544.0f };
 constexpr Rc hdr = { 52.0f, 0.0f, 1096.0f, 46.0f };

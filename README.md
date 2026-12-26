@@ -7,7 +7,7 @@ A free, open source, cat-themed compressor plugin (VST3) inspired by the behavio
 <p align="center"><img src="docs/screenshot.png" width="900" alt="Purrrstressor window, rendered from the real plugin editor"></p>
 <p align="center"><sub>The real plugin window (look C), rendered offscreen by the build tools.</sub></p>
 
-Status: test builds. DSP core, native editor and presets are in; still to do: tests in real hosts, installers and the manual.
+Status: DSP core, native editor and presets are in; still to do: tests in real hosts, installers and the manual.
 
 ## What it does
 

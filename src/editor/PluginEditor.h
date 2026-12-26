@@ -15,7 +15,7 @@ public:
     void resetSize();
     void openDialogForTesting (const juce::String& name); // used by tools/snapshot.cpp
 
-    static constexpr int kW = 1200, kH = 544;
+    static constexpr int kW = 1200, kH = 518;
 
 private:
     PurrrstressorProcessor& proc;

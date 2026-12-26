@@ -83,8 +83,8 @@ static int selfTest (const juce::File& fixture)
     // an editor can be made, resized and deleted
     {
         std::unique_ptr<juce::AudioProcessorEditor> ed (b.createEditor());
-        ed->setSize (600, 272);
-        ed->setSize (1800, 816);
+        ed->setSize (600, 259);
+        ed->setSize (1800, 777);
         check (ed->getWidth() == 1800, "editor creates and resizes");
     }
     if (fixture != juce::File()) bad += fixtureTest (fixture);
@@ -109,7 +109,7 @@ int main (int argc, char** argv)
     if (argc > 3) proc.setSetting (setting::look, juce::String (argv[3]));
     std::unique_ptr<juce::AudioProcessorEditor> ed (proc.createEditor());
     const double sc = argc > 2 ? juce::String (argv[2]).getDoubleValue() : 1.0;
-    ed->setSize (juce::roundToInt (1200 * sc), juce::roundToInt (544 * sc));
+    ed->setSize (juce::roundToInt (1200 * sc), juce::roundToInt (518 * sc));
     const juce::String dialog = argc > 4 ? juce::String (argv[4]) : juce::String ("none");
     const int frames = argc > 5 ? juce::String (argv[5]).getIntValue() : 30;
     // Feed a drum-and-pad loop in real time so the meters, curve dot and history show something.
